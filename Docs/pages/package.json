@@ -38,6 +38,7 @@
     "typescript": "~7.1.2"
   },
   "overrides": {
+    "parse5": "^8.1.1",
     "serialize-javascript": "^7.0.5",
     "websocket-driver": "^0.8.3"
   },
